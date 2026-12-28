@@ -444,12 +444,12 @@ export default function AboutExperience() {
           <h2>About me</h2>
           <p className={styles.dropCap}>
             I&apos;m Mohtasham Murshid Madani, an engineer from{" "}
-            <Link href="/house">Kashmir</Link>. I am heading to San
+            <Link href="/house">Kashmir</Link>, heading to San
             Francisco soon. I tend to describe myself in four parts: founder of{" "}
             <a href="https://oikina.com" target="_blank" rel="noreferrer">
               Oikina
             </a>
-            , founding engineer, open-source builder, and{" "}
+            , AI engineer, open-source builder, and{" "}
             <a
               href="https://www.researchgate.net/profile/Mohtasham-Madani"
               target="_blank"
@@ -541,13 +541,12 @@ export default function AboutExperience() {
           </p>
           <h2>What I&apos;m doing now</h2>
           <p>
-            I joined{" "}
+            I&apos;m a Founding Engineer at{" "}
             <a href="https://humeo.com" target="_blank" rel="noreferrer">
               Humeo
-            </a>{" "}
-            as a Founding Engineer and I am heading to San Francisco soon. Humeo is an
-            applied AI lab for creative intelligence in San Francisco. Its first product
-            is VideoClaw, a video agent. Most of my own time goes into{" "}
+            </a>
+            , an applied AI lab for creative intelligence in San Francisco. Its first
+            product is VideoClaw, a video agent. Most of my own time goes into{" "}
             <a href="https://oikina.com" target="_blank" rel="noreferrer">
               Oikina
             </a>

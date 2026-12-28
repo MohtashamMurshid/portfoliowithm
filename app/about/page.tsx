@@ -5,7 +5,7 @@ import AboutExperience from "./AboutExperience";
 
 const siteUrl = "https://www.mohtasham.dev";
 const description =
-  "Mohtasham Murshid Madani is the founder of Oikina, a founding engineer at Humeo, open-source builder, and researcher heading to San Francisco soon.";
+  "Mohtasham Murshid Madani is the founder of Oikina, a Founding Engineer at Humeo, open-source builder, and researcher heading to San Francisco soon.";
 const aboutOgImage = getOgImage("page", "About Mohtasham Murshid Madani", "about");
 
 const profilePageSchema = {
