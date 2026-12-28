@@ -30,7 +30,7 @@ const Landing = ({ npmDownloadText }: LandingProps) => {
     linkedinUrl: "https://www.linkedin.com/in/mohtashammurshid/",
     xUrl: "https://x.com/mohtasham",
     researchUrl: "https://www.researchgate.net/profile/Mohtasham-Madani",
-    blogUrl: "https://blogwithm.netlify.app/blog",
+    blogUrl: "/blog",
     email: "mohtashammurshid@gmail.com",
     smarttexUrl: "https://smarttex.vercel.app",
   };
