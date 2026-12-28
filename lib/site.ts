@@ -6,7 +6,7 @@ export const portfolioName = "Mohtasham's Portfolio";
 export const contactEmail = "mohtashammurshid@gmail.com";
 export const defaultTitle = `${portfolioName} | ${siteName}, Founder and AI Engineer`;
 export const defaultDescription =
-  "Mohtasham Murshid Madani is a founder and AI engineer in Kuala Lumpur exploring how artificial intelligence can change the way we live.";
+  "Mohtasham Murshid Madani is a founder and AI engineer heading to San Francisco soon, exploring how artificial intelligence can change the way we live.";
 export const rssPath = "/rss.xml";
 
 export function toIsoDateTime(value: string) {

@@ -191,8 +191,8 @@ export default function HeroExperience({ latestPost }: HeroExperienceProps) {
             <span>exploring how AI can change the way we live.</span>
           </h1>
           <p className={styles.status}>
-            Currently based in <span>📍 Kuala Lumpur</span>. AI Engineer at{" "}
-            <a href="https://citysage.my">CitySage</a>.
+            Heading to <span>📍 San Francisco</span> soon. Founding Engineer at{" "}
+            <a href="https://humeo.com">Humeo</a>.
           </p>
           <a className={styles.email} href="mailto:mohtashammurshid@gmail.com">
             Email me

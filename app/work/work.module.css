@@ -30,8 +30,7 @@
 
 .featured {
   box-sizing: border-box;
-  height: calc(100dvh - 88px);
-  overflow: hidden;
+  min-height: calc(100dvh - 88px);
   padding-top: clamp(18px, 3.5dvh, 38px);
 }
 
@@ -254,7 +253,7 @@
   }
 
   .featured {
-    height: calc(100dvh - 72px);
+    min-height: calc(100dvh - 72px);
     padding-top: 22px;
   }
 

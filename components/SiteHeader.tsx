@@ -95,7 +95,7 @@ export default function SiteHeader() {
         </nav>
 
         <div className={styles.socials} aria-label="Social links">
-          <a href="https://x.com/mohtashamdotdev" aria-label="X"><FaXTwitter aria-hidden="true" /></a>
+          <a href="https://x.com/mohtasham" aria-label="X"><FaXTwitter aria-hidden="true" /></a>
           <a href="https://github.com/MohtashamMurshid" aria-label="GitHub"><FaGithub aria-hidden="true" /></a>
           <a href="https://www.linkedin.com/in/mohtashammurshid/" aria-label="LinkedIn"><FaLinkedinIn aria-hidden="true" /></a>
         </div>

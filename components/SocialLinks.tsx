@@ -24,7 +24,7 @@ const SocialLinks = ({ githubUrl, linkedinUrl, xUrl }: SocialLinksProps) => {
         <a
           href={xUrl}
           className="hover:underline"
-          aria-label="X (@mohtashamdotdev)"
+          aria-label="X (@mohtasham)"
           rel="noopener noreferrer"
           target="_blank"
         >

@@ -3,7 +3,7 @@ import type { NextConfig } from "next";
 const contactRedirects = [
   {
     source: "/x",
-    destination: "https://x.com/mohtashamdotdev",
+    destination: "https://x.com/mohtasham",
     permanent: true,
   },
   {

@@ -17,17 +17,18 @@ function section(title: string, paragraphs: readonly string[]) {
 }
 
 const projectIndex = projects.map((p) => link(p.name, `/work/${p.slug}`, p.summary)).join("\n");
-const contact = `Contact: [${contactEmail}](mailto:${contactEmail}).\n\n[GitHub](https://github.com/MohtashamMurshid) · [LinkedIn](https://www.linkedin.com/in/mohtashammurshid/) · [X](https://x.com/mohtashamdotdev)`;
+const contact = `Contact: [${contactEmail}](mailto:${contactEmail}).\n\n[GitHub](https://github.com/MohtashamMurshid) · [LinkedIn](https://www.linkedin.com/in/mohtashammurshid/) · [X](https://x.com/mohtasham)`;
 
 // Summaries for visual experiences; articles and case-study narratives below
 // come from the same content records as their HTML counterparts.
 const pages = new Map<string, { title: string; body: string }>([
-  ["/", { title: `${portfolioName} | ${siteName}`, body: `${defaultDescription}\n\nAI Engineer at [CitySage](https://citysage.my) and founder of [Oikina](${siteUrl}/work/oikina).\n\n${section("Selected work", [projectIndex])}\n\n${section("Explore", [link("About Mohtasham", "/about"), link("Writing", "/blog"), link(developerTitle, "/developers"), link("Events", "/events"), link("Books", "/books")])}\n\n${section("Contact", [contact])}` }],
+  ["/", { title: `${portfolioName} | ${siteName}`, body: `${defaultDescription}\n\nFounding Engineer at [Humeo](https://humeo.com) and founder of [Oikina](${siteUrl}/work/oikina).\n\n${section("Selected work", [projectIndex])}\n\n${section("Explore", [link("About Mohtasham", "/about"), link("Writing", "/blog"), link(developerTitle, "/developers"), link("Events", "/events"), link("Books", "/books")])}\n\n${section("Contact", [contact])}` }],
   ["/developers", { title: developerTitle, body: developerBody }],
   ["/ren", { title: renTitle, body: getRenBody() }],
-  ["/about", { title: `About ${siteName}`, body: `I am an engineer from Kashmir, now based in Kuala Lumpur. I am the founder of Oikina, an AI engineer, an open-source builder, and a researcher.\n\n${section("Background and current work", [
+  ["/about", { title: `About ${siteName}`, body: `I am an engineer from Kashmir, heading to San Francisco soon. I am the founder of Oikina, an AI engineer, an open-source builder, and a researcher.\n\n${section("Background and current work", [
     "I moved to Kuala Lumpur in February 2023 and studied computer science at Taylor's University from March 2023 to March 2026, specialising in artificial intelligence. I graduated with first-class honours.",
-    "I interned at CitySage and returned as an AI engineer in March 2026. I build AI agents for government and city councils, along with geospatial AI software.",
+    "I interned at CitySage and returned as an AI engineer in March 2026.",
+    "I am a Founding Engineer at Humeo, an applied AI lab for creative intelligence in San Francisco. Its first product is VideoClaw, a video agent.",
     "Outside work, I build Oikina and getdesign, maintain open-source projects including md-to-docx, and research language models and AI systems.",
   ])}\n\n${section("Community", ["I am part of the Malaysian AI Residency and a Cursor Ambassador. I help run hackathons, meetups, and student builder sessions.", link("Event case studies", "/events")])}\n\n${section("Away from work", ["I play Valorant, watch scripted Minecraft videos, and ski in Gulmarg. Kashmir still feels like home.", link("Reading notes", "/books"), link("Interactive home in Kashmir", "/house")])}\n\n${section("Contact", [contact])}` }],
   ["/work", { title: `Work by ${siteName}`, body: `${projectIndex}\n\n${section("Archive", [archiveProjects.map((p) => link(p.name, `/work/archive/${p.slug}`, `${p.year}. ${p.summary}`)).join("\n")])}` }],
