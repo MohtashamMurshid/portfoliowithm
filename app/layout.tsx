@@ -63,7 +63,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: defaultTitle,
     description: defaultDescription,
-    creator: "@mohtashamdotdev",
+    creator: "@mohtasham",
   },
   robots: {
     index: true,
@@ -117,11 +117,6 @@ export default function RootLayout({
                   email: contactEmail,
                   contactType: "Project inquiries and collaboration",
                 },
-                address: {
-                  "@type": "PostalAddress",
-                  addressLocality: "Kuala Lumpur",
-                  addressCountry: "MY",
-                },
                 alternateName: [
                   "Mohtasham Madani",
                   "\u0645\u062D\u062A\u0634\u0645 \u0645\u0631\u0634\u062F \u0645\u062F\u0646\u064A",
@@ -130,17 +125,17 @@ export default function RootLayout({
                 sameAs: [
                   "https://github.com/MohtashamMurshid",
                   "https://www.linkedin.com/in/mohtashammurshid/",
-                  "https://x.com/mohtashamdotdev",
+                  "https://x.com/mohtasham",
                   "https://www.instagram.com/mohtashammurshid/",
                   "https://peerlist.io/mohtasham",
                   "https://luma.com/user/mohtasham",
                   "https://www.researchgate.net/profile/Mohtasham-Madani",
                 ],
-                jobTitle: "AI Engineer",
+                jobTitle: "Founding Engineer",
                 worksFor: {
                   "@type": "Organization",
-                  name: "CitySage",
-                  url: "https://citysage.my",
+                  name: "Humeo",
+                  url: "https://humeo.com",
                 },
                 alumniOf: {
                   "@type": "CollegeOrUniversity",

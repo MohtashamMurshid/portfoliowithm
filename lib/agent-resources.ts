@@ -56,7 +56,7 @@ For project questions or collaboration, [email ${siteName}](mailto:${contactEmai
 // llms.txt H2 sections contain file-list entries, as required by llmstxt.org.
 export const llmsText = `# ${portfolioName}
 
-> The personal portfolio of ${siteName}, founder of Oikina, AI engineer at CitySage, and open-source developer based in Kuala Lumpur, Malaysia.
+> The personal portfolio of ${siteName}, founder of Oikina, Founding Engineer at Humeo, and open-source developer heading to San Francisco soon.
 
 Use this site to find Mohtasham's work, developer tools, technical writing, and public contact information. This is a personal portfolio. Product setup and credentials are documented in the linked project repositories.
 

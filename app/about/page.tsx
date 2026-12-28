@@ -5,7 +5,7 @@ import AboutExperience from "./AboutExperience";
 
 const siteUrl = "https://www.mohtasham.dev";
 const description =
-  "Mohtasham Murshid Madani is the founder of Oikina, an AI engineer, open-source builder, and researcher based in Kuala Lumpur.";
+  "Mohtasham Murshid Madani is the founder of Oikina, a founding engineer at Humeo, open-source builder, and researcher heading to San Francisco soon.";
 const aboutOgImage = getOgImage("page", "About Mohtasham Murshid Madani", "about");
 
 const profilePageSchema = {
@@ -14,7 +14,7 @@ const profilePageSchema = {
   "@id": `${siteUrl}/about#profile-page`,
   url: `${siteUrl}/about`,
   name: "About Mohtasham Murshid Madani",
-  dateModified: toIsoDateTime("2026-08-27"),
+  dateModified: toIsoDateTime("2026-12-28"),
   mainEntity: {
     "@id": `${siteUrl}/#person`,
   },

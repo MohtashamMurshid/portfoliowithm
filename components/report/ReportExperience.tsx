@@ -390,7 +390,7 @@ export default function ReportExperience({ npmDownloadText }: ReportExperiencePr
             <div className="report-colophon-links">
               <a href="https://github.com/mohtashammurshid">GitHub</a>
               <a href="https://www.linkedin.com/in/mohtashammurshid/">LinkedIn</a>
-              <a href="https://x.com/mohtashamdotdev">X</a>
+              <a href="https://x.com/mohtasham">X</a>
               <Link href="/work#archive">Past editions</Link>
             </div>
             <div className="report-seal" aria-hidden="true"><span>OII</span><small>01</small></div>

@@ -23,12 +23,12 @@ const Landing = ({ npmDownloadText }: LandingProps) => {
     subtitle:
       "Bachelor of Science in Computer Science specializing in Artificial Intelligence (Honors).",
     description:
-      "AI Engineer at CitySage, founder of getdesign, and open-source builder.",
+      "Founding Engineer at Humeo, founder of getdesign, and open-source builder.",
     pastExperience:
       "Building polished software, AI products, developer tools, and web experiences.",
     githubUrl: "https://github.com/mohtashammurshid",
     linkedinUrl: "https://www.linkedin.com/in/mohtashammurshid/",
-    xUrl: "https://x.com/mohtashamdotdev",
+    xUrl: "https://x.com/mohtasham",
     researchUrl: "https://www.researchgate.net/profile/Mohtasham-Madani",
     blogUrl: "https://blogwithm.netlify.app/blog",
     email: "mohtashammurshid@gmail.com",
@@ -37,10 +37,11 @@ const Landing = ({ npmDownloadText }: LandingProps) => {
 
   const buildingProjects = [
     {
-      title: "Citysage",
-      position: "AI Engineer",
-      description: "Building intelligent city-scale AI solutions.",
-      url: "https://citysage.my",
+      title: "Humeo",
+      position: "Founding Engineer",
+      description:
+        "An applied AI lab for creative intelligence in San Francisco. Its first product is VideoClaw, a video agent.",
+      url: "https://humeo.com",
       isExternal: true,
     },
     {

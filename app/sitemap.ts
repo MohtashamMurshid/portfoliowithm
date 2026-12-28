@@ -7,6 +7,7 @@ import { siteUrl } from "@/lib/site";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const siteUpdated = new Date("2026-08-27T00:00:00Z");
+  const profileUpdated = new Date("2026-12-28T00:00:00Z");
   // Update this baseline for changes to the blog index itself, not on every build.
   const blogIndexUpdated = new Date("2026-08-30T00:00:00Z");
   const blogUpdated = new Date(
@@ -27,13 +28,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: siteUrl,
-      lastModified: siteUpdated,
+      lastModified: profileUpdated,
       changeFrequency: "weekly",
       priority: 1,
     },
     {
       url: `${siteUrl}/about`,
-      lastModified: siteUpdated,
+      lastModified: profileUpdated,
       changeFrequency: "monthly",
       priority: 0.8,
     },

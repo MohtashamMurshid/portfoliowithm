@@ -432,7 +432,7 @@ export default function AboutExperience() {
       <article className={styles.article}>
         <header className={styles.intro}>
           <h1>Hi, I&apos;m Mohtasham.</h1>
-          <p className={styles.updated}>Updated Aug 27, 2026</p>
+          <p className={styles.updated}>Updated Dec 28, 2026</p>
           <blockquote>
             <span aria-hidden="true">&quot;</span>
             My first memory of computers is <em>Microsoft Paint</em> on my dad&apos;s PC.
@@ -444,12 +444,12 @@ export default function AboutExperience() {
           <h2>About me</h2>
           <p className={styles.dropCap}>
             I&apos;m Mohtasham Murshid Madani, an engineer from{" "}
-            <Link href="/house">Kashmir</Link> now based in Kuala
-            Lumpur. I tend to describe myself in four parts: founder of{" "}
+            <Link href="/house">Kashmir</Link>. I am heading to San
+            Francisco soon. I tend to describe myself in four parts: founder of{" "}
             <a href="https://oikina.com" target="_blank" rel="noreferrer">
               Oikina
             </a>
-            , AI engineer, open-source builder, and{" "}
+            , founding engineer, open-source builder, and{" "}
             <a
               href="https://www.researchgate.net/profile/Mohtasham-Madani"
               target="_blank"
@@ -541,12 +541,13 @@ export default function AboutExperience() {
           </p>
           <h2>What I&apos;m doing now</h2>
           <p>
-            At{" "}
-            <a href="https://citysage.my" target="_blank" rel="noreferrer">
-              CitySage
-            </a>
-            , I build AI agents for government and city councils, along with geospatial AI
-            software. Most of my own time goes into{" "}
+            I joined{" "}
+            <a href="https://humeo.com" target="_blank" rel="noreferrer">
+              Humeo
+            </a>{" "}
+            as a Founding Engineer and I am heading to San Francisco soon. Humeo is an
+            applied AI lab for creative intelligence in San Francisco. Its first product
+            is VideoClaw, a video agent. Most of my own time goes into{" "}
             <a href="https://oikina.com" target="_blank" rel="noreferrer">
               Oikina
             </a>
@@ -636,7 +637,7 @@ export default function AboutExperience() {
           </p>
           <p>
             You can <a href="mailto:mohtashammurshid@gmail.com">email me</a>, find me on{" "}
-            <a href="https://x.com/mohtashamdotdev">X</a> and{" "}
+            <a href="https://x.com/mohtasham">X</a> and{" "}
             <a href="https://www.linkedin.com/in/mohtashammurshid/">LinkedIn</a>, browse my{" "}
             <a href="https://github.com/MohtashamMurshid">GitHub</a>, or look through{" "}
             <Link href="/work">my work</Link>.

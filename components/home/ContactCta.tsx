@@ -38,7 +38,7 @@ export default function ContactCta() {
         <footer className={styles.footer}>
           <p>
             Or email <a href={`mailto:${EMAIL}`}>{EMAIL}</a>. I&apos;m also on{" "}
-            <a href="https://x.com/mohtashamdotdev">X</a>,{" "}
+            <a href="https://x.com/mohtasham">X</a>,{" "}
             <a href="https://www.linkedin.com/in/mohtashammurshid/">LinkedIn</a>, and{" "}
             <a href="https://github.com/MohtashamMurshid">GitHub</a>.
           </p>

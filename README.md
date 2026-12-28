@@ -78,6 +78,6 @@ Run the test commands in another terminal while the production server is running
 
 ### Details still needing confirmation
 
-Oikina's public contact email is `mohtashammurshid@gmail.com`. Its Organization schema needs a confirmed business address. The Person schema uses the already-public Kuala Lumpur, Malaysia location.
+Oikina's public contact email is `mohtashammurshid@gmail.com`. Its Organization schema needs a confirmed business address. The Person schema omits a postal address while he is heading to San Francisco soon.
 
 Search Console ownership and indexing requests need the owner's account. Use the same portfolio name and canonical link on public profiles. Search ranking and a new readiness score must be measured after deployment and recrawling.

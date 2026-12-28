@@ -254,11 +254,17 @@ test("identity and developer discovery are present in server-rendered HTML", asy
   await expect(page.getByRole("link", { name: "Developer resources" })).toHaveAttribute("href", "/developers");
   const schemas = await page.locator('script[type="application/ld+json"]').evaluateAll((scripts) => scripts.map((s) => JSON.parse(s.textContent ?? "")));
   const person = schemas.find((s) => s["@type"] === "Person");
-  expect(person).toMatchObject({ name: "Mohtasham Murshid Madani", url: siteUrl, jobTitle: "AI Engineer" });
+  expect(person).toMatchObject({
+    name: "Mohtasham Murshid Madani",
+    url: siteUrl,
+    jobTitle: "Founding Engineer",
+    worksFor: { "@type": "Organization", name: "Humeo", url: "https://humeo.com" },
+  });
   expect(person.description).toBeTruthy();
   expect(person.sameAs).toContain("https://www.linkedin.com/in/mohtashammurshid/");
+  expect(person.sameAs).toContain("https://x.com/mohtasham");
   expect(person.contactPoint.email).toBe("mohtashammurshid@gmail.com");
-  expect(person.address).toMatchObject({ "@type": "PostalAddress", addressLocality: "Kuala Lumpur", addressCountry: "MY" });
+  expect(person.address).toBeUndefined();
   const organization = schemas.find((s) => s["@type"] === "Organization");
   expect(organization.contactPoint).toMatchObject({ "@type": "ContactPoint", email: "mohtashammurshid@gmail.com", contactType: "Founder and product inquiries" });
   const website = schemas.find((s) => s["@type"] === "WebSite");
@@ -271,7 +277,7 @@ test("identity and developer discovery are present in server-rendered HTML", asy
     .then((items) => items.find((item) => item["@type"] === "ProfilePage"));
   expect(profilePage).toMatchObject({
     mainEntity: { "@id": `${siteUrl}/#person` },
-    dateModified: toIsoDateTime("2026-08-27"),
+    dateModified: toIsoDateTime("2026-12-28"),
   });
   expect(profilePage.dateModified).toMatch(
     /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(?:\.\d+)?(?:Z|[+-]\d{2}:\d{2})$/,
@@ -292,7 +298,7 @@ test("framework payloads, redirects, and fixed-format assets keep their behavior
     expect(rsc.status()).toBe(200);
     expect(rsc.headers()["content-type"]).toContain("text/x-component");
   }
-  for (const [source, destination] of [["/docs", "/developers"], ["/archive", "/work#archive"], ["/github", "https://github.com/mohtashammurshid"], ["/x", "https://x.com/mohtashamdotdev"], ["/ig", "https://www.instagram.com/mohtashammurshid/"], ["/linkedin", "https://www.linkedin.com/in/mohtashammurshid/"], ["/ws", "https://wa.me/60177433260"]]) {
+  for (const [source, destination] of [["/docs", "/developers"], ["/archive", "/work#archive"], ["/github", "https://github.com/mohtashammurshid"], ["/x", "https://x.com/mohtasham"], ["/ig", "https://www.instagram.com/mohtashammurshid/"], ["/linkedin", "https://www.linkedin.com/in/mohtashammurshid/"], ["/ws", "https://wa.me/60177433260"]]) {
     const redirect = await request.get(source, { headers: { Accept: "text/markdown" }, maxRedirects: 0 });
     expect([307, 308]).toContain(redirect.status());
     expect(redirect.headers().location).toBe(destination);
