@@ -95,7 +95,7 @@ const pageCards: Record<string, Omit<OgCard, "type">> = {
   about: {
     title: "About Mohtasham",
     eyebrow: "Kashmir to Kuala Lumpur",
-    description: "Founder of Oikina, AI engineer, open-source builder, and researcher.",
+    description: "Founder of Oikina, founding engineer, open-source builder, and researcher.",
     image: "/about/mountain-portrait.jpg",
   },
   work: {
